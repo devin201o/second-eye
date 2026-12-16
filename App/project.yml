@@ -1,0 +1,26 @@
+# Regenerate the Xcode project after editing: cd App && xcodegen
+name: SecondEye
+options:
+  deploymentTarget: { iOS: "18.0" }
+packages:
+  SecondEyeCore: { path: .. }
+targets:
+  SecondEye:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    dependencies:
+      - package: SecondEyeCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.secondeye.app
+        SWIFT_VERSION: "6.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: 8GZ7W8V4Q9
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Second Eye
+        INFOPLIST_KEY_NSCameraUsageDescription: Second Eye looks at the live view to find good compositions. Nothing leaves your phone.
+        INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: Second Eye saves the photos you take to your library. It cannot see your other photos.
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight

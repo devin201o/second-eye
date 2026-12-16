@@ -1,0 +1,9 @@
+.build/
+photos/
+out/
+.swiftpm/
+photos-holdout/
+out-holdout/
+datasets/
+xcuserdata/
+.DS_Store
